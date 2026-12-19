@@ -44,3 +44,5 @@ github.com/reviewdog/errorformat v0.0.0-20240608101709-1d3280ed6bd4 h1:wFzV+/Kig
 github.com/reviewdog/errorformat v0.0.0-20240608101709-1d3280ed6bd4/go.mod h1:AqhrP0G7F9YRROF10JQwdd4cNO8bdm6bY6KzcOc3Cp8=
 github.com/reviewdog/errorformat v0.0.0-20250318114032-7c4837d1ce3c h1:wzGFR5lWeiVejQXCVgHTaVpuKUiRn++w8XDEhfxkUE4=
 github.com/reviewdog/errorformat v0.0.0-20250318114032-7c4837d1ce3c/go.mod h1:AqhrP0G7F9YRROF10JQwdd4cNO8bdm6bY6KzcOc3Cp8=
+github.com/reviewdog/errorformat v0.0.0-20261219134104-6c8b2b47657d h1:+JaEb694L6rlVdSSpAfXQQLgM5TKVv5bIaQt5V5Yfh8=
+github.com/reviewdog/errorformat v0.0.0-20261219134104-6c8b2b47657d/go.mod h1:AqhrP0G7F9YRROF10JQwdd4cNO8bdm6bY6KzcOc3Cp8=
